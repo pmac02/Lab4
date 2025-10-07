@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Coffee Purchase</title>
+    </head>
+    <body>
+    <header>
+    <a href="index.html">Home</a>
+    <a href="coffee.html">Information</a>
+  </header>
+ <h1>The Coffee Shop</h1>
+    <h3>Welcome to the Coffee Shop! Please complete the form below to submit your order.</h3>
+    <em>Make sure to complete the entire form before submission. 
+        Each section is a required field and must have one 
+        selection before proceeding. </em>
+        
+<form action="thankyou.html">
+    <p>Customer Name:
+    <input type="text" name="username" size="15"
+      maxlength="30" /></p> 
+    
+    <p>Coffee Flavors:</p>
+        <label><input type="checkbox" name="coffee" value="Vanilla"> Vanilla - $4.25</label><br>
+        <label><input type="checkbox" name="coffee" value="Caramel"> Caramel - $4.25</label><br>
+        <label><input type="checkbox" name="coffee" value="Pumpkin Spice"> Pumpkin Spice - $4.75</label><br>
+        <label><input type="checkbox" name="coffee" value="Mocha"> Mocha - $4.25</label>
+    
+    <p>Payment Method:</p>
+        <label><input type="radio" name="payment" value="Visa"> Visa</label><br>
+        <label><input type="radio" name="payment" value="Discover"> Discover</label><br>
+        <label><input type="radio" name="payment" value="MasterCard"> MasterCard</label>
+        
+
+    <br><button type="reset">Reset</button>
+        <button type="submit">Submit</button>
+    </form>
+<img src="images/pumpkin.jpg" alt="Pumpkin Spice Coffee" width="300">
+
+    </body> 
+</html>
